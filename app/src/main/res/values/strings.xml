@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Органайзер</string>
+    <string name="newTask">Новая задача</string>
+    <string name="delo">Введите дело...</string>
+    <string name="save">Сохранить</string>
+    <string name="login">Логин</string>
+    <string name="pass">Пароль</string>
+    <string name="entrer">Войти</string>
+    <string name="welc">Привет!</string>
+    <string name="liste">Список дел</string>
+    <string name="chaneProf">Сменить профиль</string>
+    <string name="ideaWeb">+ Идея из сети (API)</string>
+    <string name="textTask">Текст задачи</string>
+    <string name="del">Удалить</string>
+</resources>

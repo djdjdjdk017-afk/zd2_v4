@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Zd2_v4" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="colorPrimary">@color/primary_cyan</item>
+        <item name="colorSecondary">@color/secondary_green</item>
+    </style>
+</resources>
